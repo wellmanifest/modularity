@@ -1,0 +1,289 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-ANALYSIS-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-ANALYSIS-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-AUTH-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-AUTH-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-COMPOSE-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-COMPOSE-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-CONFORMANCE-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-CONFORMANCE-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-CONTRACT-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-CONTRACT-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-CONTRACT-002",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-CONTRACT-002"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-DIGEST-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-DIGEST-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-GRAPH-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-GRAPH-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-ID-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-ID-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-INTERNAL-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-INTERNAL-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-JSON-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-JSON-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-LAYER-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-LAYER-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-LIFECYCLE-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-LIFECYCLE-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-LIFECYCLE-002",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-LIFECYCLE-002"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-LINK-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-LINK-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-LINK-002",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-LINK-002"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-LLM-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-LLM-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-PATH-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-PATH-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-POA-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-POA-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-SCHEMA-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-SCHEMA-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-SOURCE-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-SOURCE-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-STANDARD-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-STANDARD-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-STATE-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-STATE-001"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-STATE-002",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-STATE-002"
+    },
+    {
+      "content_sha256": "sha256:0773118ab578d2535fe9276f1b95b8c45e3164190116487ae019b17085b2e95a",
+      "effects": [
+        "read"
+      ],
+      "id": "MOD-TWIN-001",
+      "source_id": "MODULARITY_ERRORS",
+      "source_kind": "poa-process",
+      "source_path": "docs/errors/catalog.json",
+      "uri": "poa-process://MOD-TWIN-001"
+    }
+  ],
+  "entry_count": 25,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "ERROR_CATALOG_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "src/registry/error-catalog.registry.policy",
+  "spec_sha256": "sha256:d4256f65191b6ae67833aa5cf055970d593a445806cfe4c7c6b178603e813319",
+  "target_schema": "wellmanifest.poa/registry/v1",
+  "ttl": null
+}

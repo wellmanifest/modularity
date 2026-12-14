@@ -1,0 +1,27 @@
+# wellmanifest.registry/toon@1 projection=ERROR_CATALOG_V1 schema=wellmanifest.poa/registry/v1
+entries[25]{id,uri,source_kind,effects}:
+  MOD-ANALYSIS-001,poa-process://MOD-ANALYSIS-001,poa-process,read
+  MOD-AUTH-001,poa-process://MOD-AUTH-001,poa-process,read
+  MOD-COMPOSE-001,poa-process://MOD-COMPOSE-001,poa-process,read
+  MOD-CONFORMANCE-001,poa-process://MOD-CONFORMANCE-001,poa-process,read
+  MOD-CONTRACT-001,poa-process://MOD-CONTRACT-001,poa-process,read
+  MOD-CONTRACT-002,poa-process://MOD-CONTRACT-002,poa-process,read
+  MOD-DIGEST-001,poa-process://MOD-DIGEST-001,poa-process,read
+  MOD-GRAPH-001,poa-process://MOD-GRAPH-001,poa-process,read
+  MOD-ID-001,poa-process://MOD-ID-001,poa-process,read
+  MOD-INTERNAL-001,poa-process://MOD-INTERNAL-001,poa-process,read
+  MOD-JSON-001,poa-process://MOD-JSON-001,poa-process,read
+  MOD-LAYER-001,poa-process://MOD-LAYER-001,poa-process,read
+  MOD-LIFECYCLE-001,poa-process://MOD-LIFECYCLE-001,poa-process,read
+  MOD-LIFECYCLE-002,poa-process://MOD-LIFECYCLE-002,poa-process,read
+  MOD-LINK-001,poa-process://MOD-LINK-001,poa-process,read
+  MOD-LINK-002,poa-process://MOD-LINK-002,poa-process,read
+  MOD-LLM-001,poa-process://MOD-LLM-001,poa-process,read
+  MOD-PATH-001,poa-process://MOD-PATH-001,poa-process,read
+  MOD-POA-001,poa-process://MOD-POA-001,poa-process,read
+  MOD-SCHEMA-001,poa-process://MOD-SCHEMA-001,poa-process,read
+  MOD-SOURCE-001,poa-process://MOD-SOURCE-001,poa-process,read
+  MOD-STANDARD-001,poa-process://MOD-STANDARD-001,poa-process,read
+  MOD-STATE-001,poa-process://MOD-STATE-001,poa-process,read
+  MOD-STATE-002,poa-process://MOD-STATE-002,poa-process,read
+  MOD-TWIN-001,poa-process://MOD-TWIN-001,poa-process,read
