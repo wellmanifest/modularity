@@ -1,0 +1,74 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-020",
+  "summary": "Adopt Policy DSL v1.1 registry compilation for error catalog",
+  "workstream": "application",
+  "classification": {
+    "kind": "FEATURE",
+    "priority": "P2",
+    "origin": "health"
+  },
+  "allowedPaths": [
+    "project/ticket-020/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "src/registry/**",
+    "tests/test_error_catalog_registry_dsl.py"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null,
+  "delivery": {
+    "acceptedBaseSha": "4c502cc94ade769e9d30f5b6d2e60bd22827ac39",
+    "targetBranch": "main",
+    "outcome": "Adopt declarative Policy DSL v1.1 registry compilation for docs/errors/catalog.json under src/registry/.",
+    "complexity": "M",
+    "estimatedMinutes": 20,
+    "budgets": {
+      "maxImplementationFiles": 9,
+      "maxAffectedComponents": 2,
+      "maxPublicInterfaceChanges": 1,
+      "maxRuntimeDependencies": 0
+    },
+    "runtimeDependencies": [],
+    "nonGoals": [
+      "No runtime schema or diagnostic code changes."
+    ],
+    "architecture": {
+      "status": "accepted",
+      "components": [
+        {
+          "name": "registry-policy-dsl",
+          "paths": [
+            "src/registry/**",
+            "tests/test_error_catalog_registry_dsl.py"
+          ]
+        }
+      ],
+      "responsibilityChanges": false,
+      "interfaceChanges": [],
+      "dataChanges": [],
+      "decision": "Compile docs/errors/catalog.json deterministically via Policy DSL v1.1 and verify parity via pytest.",
+      "rollback": "Revert touched files.",
+      "ui": {
+        "impact": "none",
+        "states": [],
+        "evidence": []
+      }
+    },
+    "validation": [
+      {
+        "criterion": "AC-01",
+        "commands": [
+          "pytest -o addopts= tests/test_error_catalog_registry_dsl.py -q",
+          "./project/governance-check.sh"
+        ],
+        "evidence": "pytest 2/2 pass and GOV-PASS succeed."
+      }
+    ]
+  }
+}
