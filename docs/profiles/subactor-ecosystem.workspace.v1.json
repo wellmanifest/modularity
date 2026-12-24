@@ -74,7 +74,7 @@
       "contracts": [
         {
           "id": "dsl-manifest",
-          "uri": "https://wellmanifest.dev/dsl/manifest/v1",
+          "uri": "https://wellmanifest.com/dsl/manifest/v1",
           "kind": "json-schema",
           "version": "1.0.0",
           "digest": "sha256:34d356b76bbd483372df84bb986e15bb84e9c1f8b11b7dc9e3a6c7276c85ed13",
@@ -302,7 +302,7 @@
       "id": "modularity-dsl",
       "from": "modularity",
       "to": "dsl",
-      "contract": "https://wellmanifest.dev/dsl/manifest/v1",
+      "contract": "https://wellmanifest.com/dsl/manifest/v1",
       "mode": "link"
     },
     {
@@ -323,7 +323,7 @@
       "id": "diagit-dsl",
       "from": "diagit",
       "to": "dsl",
-      "contract": "https://wellmanifest.dev/dsl/manifest/v1",
+      "contract": "https://wellmanifest.com/dsl/manifest/v1",
       "mode": "link"
     },
     {

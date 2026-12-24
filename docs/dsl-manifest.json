@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/wellmanifest/dsl/a16b81f38667d2920cb49e1285e36d972583e94e/schemas/dsl-manifest.schema.json",
+  "$schema": "https://raw.githubusercontent.com/wellmanifest/dsl/c9b44856168e80a0738342d0551c0f2ff64012c2/schemas/dsl-manifest.schema.json",
   "schema": "wellmanifest.dsl/manifest/v1",
   "id": "subactor.modularity",
   "name": "Subactor Modularity DSL",
@@ -64,7 +64,7 @@
     {
       "path": "docs/profiles/subactor-ecosystem.workspace.v1.json",
       "role": "profile",
-      "digest": "sha256:a9895c449a005e91abb25e1c5b55baf37343e884b799a1bcf5d5e0c436917139"
+      "digest": "sha256:9b123a540bb303f376348de2eae494959f593c57c41f0eea5c43689e3a3db9ff"
     },
     {
       "path": "docs/profiles/SUBACTOR_ECOSYSTEM.md",
@@ -166,7 +166,7 @@
       "standard": "wellmanifest.dsl",
       "version": "0.1.0-dev",
       "relation": "implements",
-      "uri": "https://github.com/wellmanifest/dsl/tree/a16b81f38667d2920cb49e1285e36d972583e94e"
+      "uri": "https://github.com/wellmanifest/dsl/tree/c9b44856168e80a0738342d0551c0f2ff64012c2"
     },
     {
       "standard": "subactor.lifecycle",
@@ -194,11 +194,11 @@
         "standard": "wellmanifest.dsl",
         "version": "0.1.0-dev",
         "repository": "https://github.com/wellmanifest/dsl",
-        "revision": "a16b81f38667d2920cb49e1285e36d972583e94e",
+        "revision": "c9b44856168e80a0738342d0551c0f2ff64012c2",
         "contracts": [
           {
-            "ref": "schema://wellmanifest.dev/dsl/manifest/v1",
-            "digest": "sha256:d128a2cab0459fab91788a062875242dc5cfd62fd9f37cab49c8adb42b28901d"
+            "ref": "schema://wellmanifest.com/dsl/manifest/v1",
+            "digest": "sha256:e64b59c27c6ae20b7a889b03a33eddaab80c29d93492ac838bd6e06e6a74cf15"
           }
         ]
       }

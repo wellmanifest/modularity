@@ -1,0 +1,81 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-022",
+  "summary": "Use the canonical schema host",
+  "workstream": "integration",
+  "classification": {
+    "kind": "SERVICE",
+    "priority": "P2",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-022/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "docs/dsl-manifest.json",
+    "docs/profiles/subactor-ecosystem.workspace.v1.json"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null,
+  "delivery": {
+    "acceptedBaseSha": "f4d746cc9770185ab7fbbc92523bcc7e7e6836e5",
+    "targetBranch": "main",
+    "outcome": "The maintained identifiers use the canonical wellmanifest.com host.",
+    "nonGoals": [
+      "Change rules or data fields.",
+      "Edit files managed by wellmanifest/new-project."
+    ],
+    "complexity": "XS",
+    "estimatedMinutes": 10,
+    "budgets": {
+      "maxImplementationFiles": 2,
+      "maxAffectedComponents": 1,
+      "maxPublicInterfaceChanges": 0,
+      "maxRuntimeDependencies": 0
+    },
+    "architecture": {
+      "status": "accepted",
+      "decision": "Pin the wellmanifest/dsl revision whose schemas already use the canonical host, with their digests.",
+      "components": [
+        {
+          "name": "contract",
+          "paths": [
+            "docs/dsl-manifest.json",
+            "docs/profiles/subactor-ecosystem.workspace.v1.json"
+          ]
+        }
+      ],
+      "responsibilityChanges": false,
+      "interfaceChanges": [],
+      "dataChanges": [],
+      "ui": {
+        "impact": "none",
+        "states": [],
+        "evidence": []
+      },
+      "rollback": "Revert the merge commit."
+    },
+    "runtimeDependencies": [],
+    "validation": [
+      {
+        "criterion": "AC-01",
+        "commands": [
+          "git grep -n wellmanifest.dev -- . ':!project' ':!.governance'"
+        ],
+        "evidence": "No match."
+      },
+      {
+        "criterion": "AC-02",
+        "commands": [
+          "./project/governance-check.sh"
+        ],
+        "evidence": "Local gate."
+      }
+    ]
+  }
+}
