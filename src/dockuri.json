@@ -1,0 +1,148 @@
+{
+  "schema": "wellmanifest.dockuri/manifest/v1",
+  "app": "wellmanifest-modularity",
+  "version": "1.0.0",
+  "repository": "https://github.com/wellmanifest/modularity",
+  "authority": "catalog_only_no_execution_grant",
+  "grants_execution_authority": false,
+  "operations": [
+    {
+      "id": "validate_modularity_document",
+      "uri": "proc://wellmanifest-modularity/validate-document/v1",
+      "description": "Validate an in-memory Modularity workspace v1 document and return sorted conformance findings.",
+      "effects": [
+        "pure"
+      ],
+      "runtimeRef": "src/modularity.py:validate_document",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "document"
+        ],
+        "properties": {
+          "document": {
+            "type": "object"
+          },
+          "root": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "validate_modularity_path",
+      "uri": "proc://wellmanifest-modularity/validate-path/v1",
+      "description": "Read a regular non-symlink Modularity workspace JSON file and return sorted conformance findings.",
+      "effects": [
+        "read"
+      ],
+      "runtimeRef": "src/modularity.py:validate_path",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "root": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "load_modularity_json_bytes",
+      "uri": "proc://wellmanifest-modularity/load-json-bytes/v1",
+      "description": "Parse strict UTF-8 JSON bytes while rejecting duplicate keys, non-finite numbers, and excessive depth.",
+      "effects": [
+        "pure"
+      ],
+      "runtimeRef": "src/modularity_io.py:load_json_bytes",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "raw"
+        ],
+        "properties": {
+          "raw": {
+            "type": "string"
+          },
+          "max_bytes": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "render_modularity_json",
+      "uri": "proc://wellmanifest-modularity/render-json/v1",
+      "description": "Render Modularity validation findings as canonical subactor.modularity/validation-report/v1 JSON.",
+      "effects": [
+        "pure"
+      ],
+      "runtimeRef": "src/modularity.py:render_json",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "findings"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "render_modularity_text",
+      "uri": "proc://wellmanifest-modularity/render-text/v1",
+      "description": "Render Modularity validation findings as deterministic human-readable text output.",
+      "effects": [
+        "pure"
+      ],
+      "runtimeRef": "src/modularity.py:render_text",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "findings"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
