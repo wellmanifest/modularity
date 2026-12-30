@@ -168,3 +168,69 @@ class TestDockuriManifest(unittest.TestCase):
             self.assertIn(finding.code, err_text)
 
         self.assertIsNotNone(modularity.Finding)
+
+    def test_all_five_output_schemas_are_closed_and_match_live_outputs(self) -> None:
+        manifest = _load_manifest()
+        by_id = {op["id"]: op for op in manifest["operations"]}
+        self.assertEqual(set(by_id.keys()), EXPECTED_OPERATION_IDS)
+        for op_id, op in by_id.items():
+            self.assertIn("outputSchema", op, f"missing outputSchema for {op_id}")
+            self.assertIsInstance(op["outputSchema"], dict)
+
+        expected_finding_keys = {"code", "path", "message", "severity"}
+        invalid_findings = modularity.validate_document({})
+        self.assertTrue(invalid_findings)
+        for op_id in ("validate_modularity_document", "validate_modularity_path"):
+            schema = by_id[op_id]["outputSchema"]
+            self.assertEqual(schema.get("type"), "array")
+            item_schema = schema["items"]
+            self.assertEqual(item_schema.get("type"), "object")
+            self.assertIs(item_schema.get("additionalProperties"), False)
+            self.assertEqual(set(item_schema["required"]), expected_finding_keys)
+            self.assertEqual(set(item_schema["properties"]), expected_finding_keys)
+            for finding in invalid_findings:
+                payload = {k: getattr(finding, k) for k in expected_finding_keys}
+                self.assertEqual(set(payload.keys()), set(item_schema["required"]))
+                for k, v in payload.items():
+                    self.assertIsInstance(v, str)
+                    self.assertGreaterEqual(len(v), item_schema["properties"][k]["minLength"])
+                tampered = dict(payload)
+                tampered["unexpectedField"] = "extra"
+                self.assertNotEqual(set(tampered.keys()), set(item_schema["required"]))
+
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            tmp_root = Path(tmp_dir)
+            bad_file = tmp_root / "bad.json"
+            bad_file.write_text('{"schema": "invalid"}', encoding="utf-8")
+            path_findings = modularity.validate_path(bad_file, root=tmp_root)
+            self.assertTrue(path_findings)
+            for finding in path_findings:
+                payload = {k: getattr(finding, k) for k in expected_finding_keys}
+                self.assertEqual(set(payload.keys()), expected_finding_keys)
+
+        load_schema = by_id["load_modularity_json_bytes"]["outputSchema"]
+        branches = load_schema["anyOf"]
+        self.assertEqual(len(branches), 3)
+        obj_branch = next(b for b in branches if b.get("type") == "object")
+        arr_branch = next(b for b in branches if b.get("type") == "array")
+        prim_branch = next(b for b in branches if isinstance(b.get("type"), list))
+        self.assertIsInstance(obj_branch.get("additionalProperties"), dict)
+        self.assertIsInstance(arr_branch.get("items"), dict)
+        self.assertEqual(set(prim_branch["type"]), {"string", "number", "boolean", "null"})
+        load_json_bytes = _resolve_runtime_ref(by_id["load_modularity_json_bytes"]["runtimeRef"])
+        self.assertIsInstance(load_json_bytes(b'{"a": 1}'), dict)
+        self.assertIsInstance(load_json_bytes(b'[1, 2]'), list)
+        self.assertIsInstance(load_json_bytes(b'"ok"'), str)
+        self.assertIsNone(load_json_bytes(b"null"))
+
+        rj_schema = by_id["render_modularity_json"]["outputSchema"]
+        self.assertEqual(rj_schema, {"type": "string", "minLength": 2})
+        rj_out = modularity.render_json(PROFILE_FIXTURE, [])
+        self.assertIsInstance(rj_out, str)
+        self.assertGreaterEqual(len(rj_out), rj_schema["minLength"])
+
+        rt_schema = by_id["render_modularity_text"]["outputSchema"]
+        self.assertEqual(rt_schema, {"type": "string", "minLength": 1})
+        rt_out = modularity.render_text(PROFILE_FIXTURE, [])
+        self.assertIsInstance(rt_out, str)
+        self.assertGreaterEqual(len(rt_out), rt_schema["minLength"])
