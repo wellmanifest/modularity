@@ -1,0 +1,89 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-024",
+  "summary": "Close all five DockURI outputSchemas and add live conformance tests",
+  "workstream": "application",
+  "classification": {
+    "kind": "FEATURE",
+    "priority": "P1",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-024/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "src/dockuri.json",
+    "tests/test_dockuri_manifest.py"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null,
+  "delivery": {
+    "acceptedBaseSha": "6bc3fdb64eab8988d6d224405af0d5f427497599",
+    "targetBranch": "main",
+    "outcome": "Add strictly closed Draft 2020-12 outputSchema definitions to all five DockURI operations in src/dockuri.json and live stdlib conformance tests in tests/test_dockuri_manifest.py.",
+    "nonGoals": [
+      "Grant execution, merge, or approval authority.",
+      "Modify existing modularity validation rules or runtime dependencies.",
+      "Edit files managed by wellmanifest/new-project."
+    ],
+    "complexity": "S",
+    "estimatedMinutes": 15,
+    "budgets": {
+      "maxImplementationFiles": 2,
+      "maxAffectedComponents": 1,
+      "maxPublicInterfaceChanges": 0,
+      "maxRuntimeDependencies": 0
+    },
+    "architecture": {
+      "status": "accepted",
+      "decision": "Declare closed Draft 2020-12 outputSchema entries for all five pure/read operations in src/dockuri.json and verify live output parity and key closure in tests/test_dockuri_manifest.py.",
+      "components": [
+        {
+          "name": "application",
+          "paths": [
+            "src/dockuri.json",
+            "tests/test_dockuri_manifest.py"
+          ]
+        }
+      ],
+      "responsibilityChanges": false,
+      "interfaceChanges": [],
+      "dataChanges": [],
+      "ui": {
+        "impact": "none",
+        "states": [],
+        "evidence": []
+      },
+      "rollback": "Revert the merge commit."
+    },
+    "runtimeDependencies": [],
+    "validation": [
+      {
+        "criterion": "AC-01",
+        "commands": [
+          "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3 -m unittest discover -s tests -v"
+        ],
+        "evidence": "33/33 tests pass with 0 skipped, including live outputSchema closure and parity checks for all 5 DockURI operations."
+      },
+      {
+        "criterion": "AC-02",
+        "commands": [
+          "./project/governance-check.sh"
+        ],
+        "evidence": "GOV-PASS (0 errors, 0 warnings)."
+      },
+      {
+        "criterion": "AC-03",
+        "commands": [
+          "wellman check --json"
+        ],
+        "evidence": "Wellman specification passes with 0 errors."
+      }
+    ]
+  }
+}
